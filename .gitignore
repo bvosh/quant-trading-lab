@@ -1,0 +1,106 @@
+# ==========================================
+# Python Virtual Environments
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python Cache and Compiled Files
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# Environment Variables and Credentials
+# ==========================================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+credentials.json
+secrets.json
+
+# ==========================================
+# VS Code
+# ==========================================
+
+.vscode/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Local Financial and Market Data
+# ==========================================
+
+/data/*
+!/data/.gitkeep
+
+# ==========================================
+# Machine Learning Model Artifacts
+# ==========================================
+
+/models/**/*.pkl
+/models/**/*.pickle
+/models/**/*.joblib
+/models/**/*.h5
+/models/**/*.hdf5
+/models/**/*.keras
+/models/**/*.onnx
+/models/**/*.pt
+/models/**/*.pth
+
+# ==========================================
+# Local Databases
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# Testing and Code Quality
+# ==========================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Python Build Files
+# ==========================================
+
+build/
+dist/
+*.egg-info/
