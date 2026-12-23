@@ -1,0 +1,9 @@
+# Lab requirements. vectorbt is pinned because it defines how a backtest
+# behaves; the rest follow the book's requirements-ch13.txt ranges.
+vectorbt==0.28.5
+numpy>=2.1.0,<2.2
+pandas>=2.2.3,<2.3
+pyarrow>=15.0
+matplotlib
+yfinance>=0.2.60,<0.3
+pytest

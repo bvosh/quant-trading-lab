@@ -1,0 +1,19 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # The light install covers the lookahead and metrics tests. The harness
+      # test skips without vectorbt; run it locally after
+      # pip install -r requirements-lab.txt.
+      - run: pip install "numpy>=2.1.0,<2.2" "pandas>=2.2.3,<2.3" pyarrow pytest
+      - run: python -m pytest -q
